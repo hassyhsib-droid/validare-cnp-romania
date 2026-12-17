@@ -48,7 +48,7 @@ console.log(rezultat);
 
 Rezultatul așteptat pentru exemplul sintetic de mai sus este adevărat. Asta înseamnă doar că valoarea respectă regulile de format implementate în acest depozit. Nu înseamnă că valoarea aparține unei persoane și nu înseamnă că a fost emisă oficial și nu înseamnă că poate fi folosită în afara testării și demonstrației și educației. Documentația produsului și mesajele din interfață trebuie să păstreze această limită clară pentru utilizatori și pentru echipa de suport.
 
-Pentru exemple suplimentare de test poți folosi un generator CNP pentru date sintetice atunci când ai nevoie de valori valide ca format pentru dezvoltare și QA și documentație. Important este să marchezi mediile de test ca date fictive și să nu amesteci valorile sintetice cu nume reale sau adrese reale sau telefoane reale. O persoană fictivă coerentă pentru staging trebuie inventată complet și trebuie să fie ușor de recunoscut ca dată de test de către orice membru al echipei.
+Pentru exemple suplimentare de test poți folosi un [generator CNP pentru date sintetice](https://generatorcnp.com) atunci când ai nevoie de valori valide ca format pentru dezvoltare și QA și documentație. Important este să marchezi mediile de test ca date fictive și să nu amesteci valorile sintetice cu nume reale sau adrese reale sau telefoane reale. O persoană fictivă coerentă pentru staging trebuie inventată complet și trebuie să fie ușor de recunoscut ca dată de test de către orice membru al echipei.
 
 ## Cum rulezi testele cu date sintetice
 
